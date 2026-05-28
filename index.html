@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloud Roadmap Hub - Especialización Ingeniero Cloud 2026</title>
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-icon">
+          <i class="fas fa-cloud"></i>
+        </div>
+        <h2>Cloud Hub</h2>
+      </div>
+      
+      <div class="menu-section">
+        <span class="menu-title">Navegación</span>
+        <ul class="menu-list">
+          <li class="menu-item active">
+            <button data-tab="dashboard-tab">
+              <i class="fas fa-chart-line"></i> Dashboard Overview
+            </button>
+          </li>
+          <li class="menu-item">
+            <button data-tab="tech-tab">
+              <i class="fas fa-route"></i> Roadmap Técnico
+            </button>
+          </li>
+          <li class="menu-item">
+            <button data-tab="english-tab">
+              <i class="fas fa-language"></i> Inmersión Inglés
+            </button>
+          </li>
+          <li class="menu-item">
+            <button data-tab="prompts-tab">
+              <i class="fas fa-brain"></i> Sparring de Prompts
+            </button>
+          </li>
+          <li class="menu-item">
+            <button data-tab="vocab-tab">
+              <i class="fas fa-spell-check"></i> Vocab Tracker
+            </button>
+          </li>
+          <li class="menu-item">
+            <button data-tab="star-tab">
+              <i class="fas fa-folder-open"></i> Portafolio STAR
+            </button>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="sidebar-footer">
+        <div class="user-profile">
+          <div class="user-avatar">IC</div>
+          <div class="user-info">
+            <span class="user-name">Ingeniero Cloud</span>
+            <span class="user-role">Especialización 2026</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+      
+      <!-- Top Header -->
+      <header class="main-header">
+        <div class="welcome-msg">
+          <h1>Plan de Especialización Cloud</h1>
+          <p>Ruta estratégica para el dominio de infraestructuras globales y empleabilidad internacional sin costo.</p>
+        </div>
+        <div class="meta-stats">
+          <div class="quick-stat-card tech">
+            <i class="fas fa-microchip"></i>
+            <div>
+              <div class="quick-stat-value" id="header-tech-percent">0%</div>
+              <div class="quick-stat-label">Progreso Técnico</div>
+            </div>
+          </div>
+          <div class="quick-stat-card english">
+            <i class="fas fa-globe-americas"></i>
+            <div>
+              <div class="quick-stat-value" id="header-eng-percent">0%</div>
+              <div class="quick-stat-label">Progreso Inglés</div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- TAB PANE: DASHBOARD OVERVIEW -->
+      <section id="dashboard-tab" class="tab-pane active">
+        
+        <!-- Dashboard Progress Cards Grid -->
+        <div class="dashboard-grid">
+          
+          <div class="dash-summary-card tech-progress">
+            <div class="dash-card-header">
+              <span class="dash-progress-title">Avance Tecnológico</span>
+              <div class="dash-card-icon"><i class="fas fa-server"></i></div>
+            </div>
+            <span class="dash-progress-number" id="dash-tech-percent">0%</span>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" id="dash-tech-bar" style="width: 0%"></div>
+            </div>
+          </div>
+          
+          <div class="dash-summary-card english-progress">
+            <div class="dash-card-header">
+              <span class="dash-progress-title">Fluidez Inglés C1</span>
+              <div class="dash-card-icon"><i class="fas fa-comments"></i></div>
+            </div>
+            <span class="dash-progress-number" id="dash-eng-percent">0%</span>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" id="dash-eng-bar" style="width: 0%"></div>
+            </div>
+          </div>
+          
+          <div class="dash-summary-card habits-count">
+            <div class="dash-card-header">
+              <span class="dash-progress-title">Hábitos Semanales</span>
+              <div class="dash-card-icon"><i class="fas fa-calendar-check"></i></div>
+            </div>
+            <span class="dash-progress-number" id="dash-habits-count">0/7</span>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" id="dash-habits-bar" style="width: 0%"></div>
+            </div>
+          </div>
+          
+        </div>
+
+        <!-- Split Dashboard Layout -->
+        <div class="dashboard-split">
+          
+          <!-- Column Left: Strategic Principles for Success -->
+          <div class="dashboard-details">
+            <div class="glass-card cyan">
+              <div class="section-header">
+                <h2><i class="fas fa-shield-halved"></i> Pilares de Viabilidad e Impacto del Plan</h2>
+              </div>
+              <p style="color: var(--text-muted); line-height: 1.6; margin-bottom: 1.25rem;">
+                Para garantizar que este plan no quede truncado, se implementa una estrategia de autoaprendizaje blindada ante las deficiencias académicas comunes y adaptada al mercado global de 2026:
+              </p>
+              
+              <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+                
+                <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <div style="background: var(--accent-cyan-glow); color: var(--accent-cyan); width: 36px; height: 36px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid rgba(0,242,254,0.15);">
+                    <i class="fas fa-skull-crossbones"></i>
+                  </div>
+                  <div>
+                    <h4 style="font-size: 0.95rem; margin-bottom: 0.25rem;">Plan de Desintoxicación de IA (3 Meses)</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;">
+                      Los primeros 60-90 minutos de cada sesión técnica se realizan sin asistencia de IA. Forzarse a consultar manuales de terminal (`man`), especificaciones técnicas y documentación oficial consolida las conexiones neuronales requeridas para resolver fallos de producción bajo presión.
+                    </p>
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <div style="background: var(--accent-blue-glow); color: var(--accent-blue); width: 36px; height: 36px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid rgba(59,130,246,0.15);">
+                    <i class="fas fa-graduation-cap"></i>
+                  </div>
+                  <div>
+                    <h4 style="font-size: 0.95rem; margin-bottom: 0.25rem;">Rechazo de Diplomados Ineficientes</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;">
+                      La educación continua local en Chile suele estar desactualizada en cuanto a infraestructuras dinámicas y optimizaciones para modelos de lenguaje. Se prioriza el autoaprendizaje práctico de alto impacto y la obtención de credenciales internacionales con alto retorno de inversión (ROI) como AWS Solutions Architect Associate (SAA).
+                    </p>
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 1rem; align-items: flex-start;">
+                  <div style="background: rgba(142,222,100,0.1); color: var(--success); width: 36px; height: 36px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid rgba(142,222,100,0.15);">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                  </div>
+                  <div>
+                    <h4 style="font-size: 0.95rem; margin-bottom: 0.25rem;">Portafolio STAR adaptado a Ley de Ciberseguridad</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4;">
+                      Los tres proyectos obligatorios demuestran habilidades complejas de seguridad y optimización de costos. El Proyecto 3 integra alertas automatizadas con AWS Lambda alineadas con las exigencias legales de reporte de incidentes en menos de 3 horas dictadas por la Ley Marco de Ciberseguridad 21.663 de Chile, atrayendo headhunters internacionales.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+            
+            <!-- Backup area inside Dashboard -->
+            <div class="glass-card" style="padding: 1.5rem 2rem;">
+              <div style="display: flex; justify-content: space-between; align-items: center;">
+                <div>
+                  <h3 style="font-size: 1.1rem; margin-bottom: 0.25rem;"><i class="fas fa-database" style="color: var(--accent-blue); margin-right: 0.5rem;"></i> Salvaguarda de Progreso</h3>
+                  <p style="color: var(--text-muted); font-size: 0.85rem;">Exporta tu progreso local en formato JSON para respaldar tus datos en caso de limpieza de caché.</p>
+                </div>
+                <div style="display: flex; gap: 0.75rem;">
+                  <button class="action-btn secondary" id="backup-export-btn"><i class="fas fa-download"></i> Exportar</button>
+                  <label class="action-btn" style="cursor: pointer;">
+                    <i class="fas fa-upload"></i> Importar
+                    <input type="file" id="backup-import-file" style="display: none;" accept=".json">
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column Right: Daily habits Checklist -->
+          <div class="dashboard-sidebar">
+            <div class="glass-card purple" style="height: 100%;">
+              <div class="section-header">
+                <h2><i class="fas fa-clock"></i> Hábitos Diarios</h2>
+              </div>
+              <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.5; margin-bottom: 1.5rem;">
+                Compromiso mínimo sugerido: 10-15 horas técnicas semanales + 1 hora de inmersión en inglés diaria. Marca tus logros del día:
+              </p>
+              
+              <div class="weekly-schedule-list">
+                
+                <div class="schedule-item">
+                  <span class="schedule-day-badge day-lunes">Lunes</span>
+                  <div class="schedule-info">
+                    <div class="schedule-task">Comprensión Auditiva</div>
+                    <div class="schedule-duration">Podcast técnico / 25 min</div>
+                  </div>
+                  <div class="schedule-action">
+                    <input type="checkbox" class="habit-checkbox" data-day="lunes">
+                  </div>
+                </div>
+
+                <div class="schedule-item">
+                  <span class="schedule-day-badge day-martes">Martes</span>
+                  <div class="schedule-info">
+                    <div class="schedule-task">Comprensión Lectora</div>
+                    <div class="schedule-duration">Docs / Newsletters / 20 min</div>
+                  </div>
+                  <div class="schedule-action">
+                    <input type="checkbox" class="habit-checkbox" data-day="martes">
+                  </div>
+                </div>
+
+                <div class="schedule-item">
+                  <span class="schedule-day-badge day-miercoles">Miércoles</span>
+                  <div class="schedule-info">
+                    <div class="schedule-task">Pronunciación</div>
+                    <div class="schedule-duration">ELSA Speak / 15 min</div>
+                  </div>
+                  <div class="schedule-action">
+                    <input type="checkbox" class="habit-checkbox" data-day="miercoles">
+                  </div>
+                </div>
+
+                <div class="schedule-item">
+                  <span class="schedule-day-badge day-jueves">Jueves</span>
+                  <div class="schedule-info">
+                    <div class="schedule-task">Conversación IA</div>
+                    <div class="schedule-duration">Modo de Voz / 20 min</div>
+                  </div>
+                  <div class="schedule-action">
+                    <input type="checkbox" class="habit-checkbox" data-day="jueves">
+                  </div>
+                </div>
+
+                <div class="schedule-item">
+                  <span class="schedule-day-badge day-viernes">Viernes</span>
+                  <div class="schedule-info">
+                    <div class="schedule-task">Simulación Proceso</div>
+                    <div class="schedule-duration">FreeMockInterview / 25 min</div>
+                  </div>
+                  <div class="schedule-action">
+                    <input type="checkbox" class="habit-checkbox" data-day="viernes">
+                  </div>
+                </div>
+
+                <div class="schedule-item">
+                  <span class="schedule-day-badge day-sabado">Sábado</span>
+                  <div class="schedule-info">
+                    <div class="schedule-task">Evaluación Métrica</div>
+                    <div class="schedule-duration">Vocabulario / 30 min</div>
+                  </div>
+                  <div class="schedule-action">
+                    <input type="checkbox" class="habit-checkbox" data-day="sabado">
+                  </div>
+                </div>
+
+                <div class="schedule-item">
+                  <span class="schedule-day-badge day-domingo">Domingo</span>
+                  <div class="schedule-info">
+                    <div class="schedule-task">Inmersión Pasiva</div>
+                    <div class="schedule-duration">Conferencias / Variable</div>
+                  </div>
+                  <div class="schedule-action">
+                    <input type="checkbox" class="habit-checkbox" data-day="domingo">
+                  </div>
+                </div>
+
+              </div>
+              
+              <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--glass-border); border-radius: var(--radius-md); padding: 1rem; margin-top: 1.5rem; text-align: center;">
+                <span style="font-size: 0.75rem; color: var(--text-muted); display: block; margin-bottom: 0.25rem;">SIGUIENTE HITO TÉCNICO:</span>
+                <span id="dash-next-milestone" style="font-size: 0.85rem; font-weight: 700; color: var(--accent-cyan);">Mes 1: Bases de Redes y Linux</span>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+
+      </section>
+
+      <!-- TAB PANE: ROADMAP TÉCNICO OVERHAUL (Paso a Paso) -->
+      <section id="tech-tab" class="tab-pane">
+        
+        <div class="phase-selector">
+          <button class="phase-btn active" data-phase="all">Ver Todos los Meses</button>
+          <button class="phase-btn" data-phase="1">Fase I: Fundamentos (Meses 1-4)</button>
+          <button class="phase-btn" data-phase="2">Fase II: IaC y Cloud (Meses 5-8)</button>
+          <button class="phase-btn" data-phase="3">Fase III: Kubernetes y FinOps (Meses 9-12)</button>
+        </div>
+
+        <!-- 1. Linear Stepper Progress Bar -->
+        <div class="stepper-header">
+          <div class="stepper-progress-track">
+            <div class="stepper-progress-line">
+              <div class="stepper-progress-line-fill" id="tech-stepper-fill"></div>
+            </div>
+            
+            <div class="stepper-bubble-node active" data-step="0">1
+              <span class="stepper-node-tooltip">Mes 1: Redes y Linux</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="1">2
+              <span class="stepper-node-tooltip">Mes 2: Linux Admin</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="2">3
+              <span class="stepper-node-tooltip">Mes 3: Docker & AWS</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="3">4
+              <span class="stepper-node-tooltip">Mes 4: Proyecto 1</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="4">5
+              <span class="stepper-node-tooltip">Mes 5: Terraform</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="5">6
+              <span class="stepper-node-tooltip">Mes 6: CI/CD & IAM</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="6">7
+              <span class="stepper-node-tooltip">Mes 7: Kubernetes</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="7">8
+              <span class="stepper-node-tooltip">Mes 8: Proyecto 2</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="8">9
+              <span class="stepper-node-tooltip">Mes 9: IaC Avanzado</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="9">10
+              <span class="stepper-node-tooltip">Mes 10: Observabilidad</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="10">11
+              <span class="stepper-node-tooltip">Mes 11: Proyecto 3</span>
+            </div>
+            <div class="stepper-bubble-node" data-step="11">12
+              <span class="stepper-node-tooltip">Mes 12: Certificaciones</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Sliding Stepper Carousel Wrapper -->
+        <div class="stepper-carousel-wrapper">
+          <div class="stepper-carousel-track" id="roadmap-months-timeline">
+            <!-- Rendered dynamically via JS -->
+          </div>
+        </div>
+
+        <!-- 3. Stepper Navigation buttons -->
+        <div class="stepper-navigation-bar">
+          <button class="stepper-nav-btn" id="stepper-prev-btn" disabled>
+            <i class="fas fa-chevron-left"></i> Anterior
+          </button>
+          <div class="stepper-step-indicator">
+            Paso <span id="stepper-current-label">1</span> de 12
+          </div>
+          <button class="stepper-nav-btn" id="stepper-next-btn">
+            Siguiente <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+
+      </section>
+
+      <!-- TAB PANE: INMERSIÓN INGLÉS OVERHAUL (Paso a Paso) -->
+      <section id="english-tab" class="tab-pane">
+        
+        <div style="margin-bottom: 2rem;">
+          <h2 style="font-size: 1.6rem; margin-bottom: 0.5rem;"><i class="fas fa-globe" style="color: var(--accent-blue); margin-right: 0.75rem;"></i> Programa de Inglés Paralelo (Costo Cero)</h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">Ruta sistemática de 12 meses para alcanzar fluidez conversacional C1 enfocada en reclutamiento nearshore internacional.</p>
+        </div>
+
+        <!-- 1. Linear Stepper Progress Bar (English) -->
+        <div class="stepper-header">
+          <div class="stepper-progress-track">
+            <div class="stepper-progress-line">
+              <div class="stepper-progress-line-fill" id="eng-stepper-fill"></div>
+            </div>
+            
+            <div class="stepper-bubble-node active" data-eng-step="0">1
+              <span class="stepper-node-tooltip">Meses 1-2: Listening</span>
+            </div>
+            <div class="stepper-bubble-node" data-eng-step="1">2
+              <span class="stepper-node-tooltip">Meses 3-4: Speaking</span>
+            </div>
+            <div class="stepper-bubble-node" data-eng-step="2">3
+              <span class="stepper-node-tooltip">Meses 5-6: Entrevistas</span>
+            </div>
+            <div class="stepper-bubble-node" data-eng-step="3">4
+              <span class="stepper-node-tooltip">Meses 7-9: Agile Scrum</span>
+            </div>
+            <div class="stepper-bubble-node" data-eng-step="4">5
+              <span class="stepper-node-tooltip">Meses 10-12: Mock Tests</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Sliding Stepper Carousel Wrapper (English) -->
+        <div class="stepper-carousel-wrapper">
+          <div class="stepper-carousel-track" id="english-timeline-container">
+            <!-- Rendered dynamically via JS -->
+          </div>
+        </div>
+
+        <!-- 3. Stepper Navigation buttons (English) -->
+        <div class="stepper-navigation-bar">
+          <button class="stepper-nav-btn" id="eng-stepper-prev-btn" disabled>
+            <i class="fas fa-chevron-left"></i> Anterior
+          </button>
+          <div class="stepper-step-indicator">
+            Hito <span id="eng-stepper-current-label">1</span> de 5
+          </div>
+          <button class="stepper-nav-btn" id="eng-stepper-next-btn">
+            Siguiente <i class="fas fa-chevron-right"></i>
+          </button>
+        </div>
+
+      </section>
+
+      <!-- TAB PANE: SPARRING DE PROMPTS -->
+      <section id="prompts-tab" class="tab-pane">
+        
+        <div style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.6rem; margin-bottom: 0.5rem;"><i class="fas fa-wand-magic-sparkles" style="color: var(--accent-cyan); margin-right: 0.75rem;"></i> Sparring de Prompts para Inteligencia Artificial</h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">Configura y copia los prompts del Módulo 2 y Módulo 6 para entrenar de manera guiada con asistentes de lenguaje.</p>
+        </div>
+
+        <div class="prompt-grid">
+          
+          <!-- Socratic Tutor Prompt Card -->
+          <div class="prompt-card">
+            <div class="prompt-card-top">
+              <span class="prompt-badge badge-socratic">Módulo 2: Fundamentos</span>
+              <h3>Tutor Socrático Técnico</h3>
+              <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4; margin-bottom: 1.5rem;">
+                Configura a la IA como tutor socrático para que evalúe y discuta tus respuestas de red o sistemas sin regalarte explicaciones mecánicas.
+              </p>
+              
+              <div class="prompt-customize-fields">
+                <div class="form-group-custom">
+                  <label for="prompt-socratic-topic">Materia a entrenar:</label>
+                  <select id="prompt-socratic-topic">
+                    <option value="redes de computadores y Linux">Linux & Redes de Computadores</option>
+                    <option value="virtualización ligera y Dockerfiles">Docker & Contenedores</option>
+                    <option value="sintaxis HCL de Terraform">Terraform & IaC</option>
+                    <option value="arquitectura del cluster Kubernetes">Kubernetes & EKS</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="prompt-container-textarea" id="prompt-socratic-text">
+                <!-- Carga dinámica -->
+              </div>
+            </div>
+            
+            <button class="action-btn" id="copy-socratic-btn"><i class="fas fa-copy"></i> Copiar Prompt de Tutor</button>
+          </div>
+
+          <!-- English Recruiter Prompt Card -->
+          <div class="prompt-card">
+            <div class="prompt-card-top">
+              <span class="prompt-badge badge-english">Módulo 6: Inglés</span>
+              <h3>Simulador de Reclutador por Voz</h3>
+              <p style="color: var(--text-muted); font-size: 0.85rem; line-height: 1.4; margin-bottom: 1.5rem;">
+                Ideal para usar con el Modo de Voz interactivo. La IA actuará como reclutador riguroso interrumpiendo tu gramática técnica de forma constructiva.
+              </p>
+              
+              <div class="prompt-customize-fields">
+                <div class="form-group-custom">
+                  <label for="prompt-recruiter-role">Puesto de la Entrevista:</label>
+                  <select id="prompt-recruiter-role">
+                    <option value="Cloud Infrastructure Engineer">Cloud Infrastructure Engineer (AWS)</option>
+                    <option value="DevOps Engineer">DevOps & CI/CD Specialist</option>
+                    <option value="Platform Engineer">Platform Engineer (Kubernetes)</option>
+                    <option value="Cloud Security Engineer">Cloud Security Architect</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="prompt-container-textarea" id="prompt-recruiter-text">
+                <!-- Carga dinámica -->
+              </div>
+            </div>
+            
+            <button class="action-btn" id="copy-recruiter-btn" style="background: linear-gradient(135deg, var(--accent-blue), #6366f1);"><i class="fas fa-copy"></i> Copiar Prompt de Reclutador</button>
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- TAB PANE: VOCABULARY TRACKER -->
+      <section id="vocab-tab" class="tab-pane">
+        
+        <div style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.6rem; margin-bottom: 0.5rem;"><i class="fas fa-book" style="color: var(--accent-blue); margin-right: 0.75rem;"></i> Vocabulary Tracker</h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">Registra los nuevos tecnicismos en inglés anotados durante tus sesiones diarias de lectura y clasifica tu nivel de dominio.</p>
+        </div>
+
+        <div class="vocab-layout">
+          
+          <!-- Column Left: Add Word form -->
+          <div class="vocab-form glass-card purple">
+            <h3><i class="fas fa-plus-circle" style="color: var(--accent-blue);"></i> Registrar Término</h3>
+            
+            <form id="vocab-add-form" class="vocab-input-form">
+              <div class="form-group-custom">
+                <label for="vocab-word-en">Término en Inglés:</label>
+                <input type="text" id="vocab-word-en" placeholder="p.ej., Drift, Least Privilege, Handshake" required>
+              </div>
+              <div class="form-group-custom">
+                <label for="vocab-word-es">Definición o Traducción:</label>
+                <input type="text" id="vocab-word-es" placeholder="p.ej., Desviación del estado de infraestructura..." required>
+              </div>
+              <div class="form-group-custom">
+                <label for="vocab-level-select">Estado de Dominio:</label>
+                <select id="vocab-level-select">
+                  <option value="no-se">No la sé (Necesita estudio)</option>
+                  <option value="entiendo">La entiendo (Reconocimiento pasivo)</option>
+                  <option value="activo">Uso Activo (La empleo al hablar/escribir)</option>
+                </select>
+              </div>
+              <button type="submit" class="action-btn" style="background: linear-gradient(135deg, var(--accent-blue), #6366f1); margin-top: 0.5rem;"><i class="fas fa-save"></i> Guardar Término</button>
+            </form>
+          </div>
+
+          <!-- Column Right: List and search area -->
+          <div class="vocab-list-area">
+            
+            <div class="vocab-search-bar">
+              <input type="text" id="vocab-search" placeholder="Buscar términos o traducciones...">
+              <div class="vocab-count-indicator" id="dash-vocab-count" style="display: flex; align-items: center; padding: 0 1rem; border: 1px solid var(--glass-border); border-radius: var(--radius-md); font-size: 0.85rem; font-weight: 700; color: var(--accent-cyan); background: var(--glass-bg);">
+                0 palabras
+              </div>
+            </div>
+
+            <div class="vocab-filters">
+              <button class="filter-badge-btn active all" data-filter="all">Todos</button>
+              <button class="filter-badge-btn no-se" data-filter="no-se"><i class="fas fa-circle" style="color: var(--danger); font-size: 0.65rem; margin-right: 0.35rem;"></i> No la sé</button>
+              <button class="filter-badge-btn entiendo" data-filter="entiendo"><i class="fas fa-circle" style="color: var(--warning); font-size: 0.65rem; margin-right: 0.35rem;"></i> Entiendo</button>
+              <button class="filter-badge-btn activo" data-filter="activo"><i class="fas fa-circle" style="color: var(--success); font-size: 0.65rem; margin-right: 0.35rem;"></i> Uso Activo</button>
+            </div>
+
+            <div class="vocab-grid-list" id="vocab-cards-list">
+              <!-- Rendered dynamically -->
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- TAB PANE: PORTAFOLIO STAR -->
+      <section id="star-tab" class="tab-pane">
+        
+        <div style="margin-bottom: 2.5rem;">
+          <h2 style="font-size: 1.6rem; margin-bottom: 0.5rem;"><i class="fas fa-graduation-cap" style="color: var(--accent-cyan); margin-right: 0.75rem;"></i> Bitácora de Proyectos & Respuestas STAR</h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem;">Documenta y organiza las decisiones de tus 3 proyectos obligatorios bajo el marco STAR exigido en procesos de nearshoring internacional.</p>
+        </div>
+
+        <div class="project-log-tabs">
+          <button class="project-log-tab-btn active" data-project="project-1">Proyecto 1: Red Segura & IaC</button>
+          <button class="project-log-tab-btn" data-project="project-2">Proyecto 2: GitOps & EKS</button>
+          <button class="project-log-tab-btn" data-project="project-3">Proyecto 3: Auditoría & Ley 21.663</button>
+        </div>
+
+        <div id="star-panes-container">
+          <!-- Rendered dynamically via JS -->
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- Study Notes Drawer (Panel Deslizable) -->
+  <div id="study-drawer" class="study-drawer">
+    <div class="drawer-header">
+      <h3><i class="fas fa-book-open"></i> Apuntes del Recurso</h3>
+      <button id="drawer-close-btn" class="drawer-close-btn">&times;</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-resource-title" id="drawer-resource-title">Nombre del Recurso de Estudio</div>
+      <div class="drawer-meta-info" id="drawer-resource-meta">Mes 1 - Fundamentos Técnicos</div>
+      
+      <div class="form-group-custom" style="margin-top: 1.5rem;">
+        <label><i class="fas fa-globe"></i> Cuaderno NotebookLM Link:</label>
+        <input type="text" id="drawer-notebook-link" placeholder="Pegar enlace del cuaderno de NotebookLM para este mes...">
+      </div>
+      
+      <div class="form-group-custom" style="margin-top: 1.25rem; flex: 1; display: flex; flex-direction: column;">
+        <label><i class="fas fa-edit"></i> Notas de Estudio:</label>
+        <textarea id="drawer-notes-text" class="drawer-notes-textarea" placeholder="Escribe tus apuntes, comandos, conceptos clave o bitácora de errores aquí..." style="flex: 1; min-height: 220px;"></textarea>
+      </div>
+      
+      <div class="drawer-image-section">
+        <label><i class="fas fa-camera"></i> Captura Técnica / Diagrama:</label>
+        <div class="drawer-image-actions">
+          <label class="action-btn secondary" style="cursor: pointer; padding: 0.6rem 1.2rem; font-size: 0.85rem; width: fit-content;">
+            <i class="fas fa-image"></i> Adjuntar Foto
+            <input type="file" id="drawer-image-input" style="display: none;" accept="image/*">
+          </label>
+        </div>
+        <div class="drawer-image-preview-container" id="drawer-image-preview-container">
+          <!-- Rendered dynamically -->
+        </div>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <button class="action-btn" id="drawer-copy-btn" style="width: 100%;">
+        <i class="fas fa-copy"></i> Copiar para NotebookLM
+      </button>
+    </div>
+  </div>
+
+  <!-- Core Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
